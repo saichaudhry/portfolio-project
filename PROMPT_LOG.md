@@ -197,3 +197,23 @@ arrows, Enter, Esc) in dark, light, and 390px mobile; updated the AI usage notes
 Committed, pushed.
 
 <!-- Keep appending sessions below. Copy-paste your prompts and the replies. -->
+
+## HW10 portfolio update — 2026-11-22
+
+Tool: OpenAI Codex desktop.
+
+Actual user prompt:
+```text
+get everythihng ready to submit 
+```
+
+Codex added a Workout Ledger card and Mobile filter using the existing portfolio styling. The image is labeled as a browser preview with test data, not a phone screenshot. Actual mobile evidence still needs to replace it. The project description was drafted by Codex from the implemented functionality.
+
+## HW10 portfolio update (Claude Code) — 2026-11-22
+
+Actual user prompt:
+```text
+can you take it from here, and let me know what to finsih
+```
+
+Claude Code dropped the course label from the Workout Ledger card, to match the earlier "drop 15-113 labels" commit. Once Sai shared the screenshot from the iPhone, Claude Code replaced the browser-preview image with it, padded to 16:9 with sips, and removed the "pending" note.

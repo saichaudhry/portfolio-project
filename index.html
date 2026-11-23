@@ -194,12 +194,28 @@
       <div class="filters reveal" role="group" aria-label="Filter projects by tag">
         <button class="filter-button is-active" data-filter="all" type="button">All</button>
         <button class="filter-button" data-filter="web" type="button">Web</button>
+        <button class="filter-button" data-filter="mobile" type="button">Mobile</button>
         <button class="filter-button" data-filter="trading" type="button">Trading</button>
         <button class="filter-button" data-filter="work" type="button">Work</button>
         <button class="filter-button" data-filter="research" type="button">Research</button>
       </div>
 
       <div class="project-grid" id="project-grid">
+
+        <!-- Project: Workout Ledger (added with Codex + Claude Code; screenshot from Sai's iPhone in Expo Go) -->
+        <article class="project-card reveal" data-tags="mobile" id="workout-ledger">
+          <div class="project-thumb">
+            <img src="assets/workout-ledger-iphone.jpg" alt="Workout Ledger running on an iPhone in Expo Go: workout history with a 9,000 lb volume session" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Workout Ledger</h3>
+            <p>A React Native workout logger with editable sessions, local history, and exercise-by-exercise volume comparisons. Built with Expo.</p>
+            <ul class="tag-list"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>AsyncStorage</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/saichaudhry/workout-ledger" target="_blank" rel="noopener">GitHub repository</a>
+            </div>
+          </div>
+        </article>
 
         <!-- Project 1: Night Crossing -->
         <article class="project-card reveal" data-tags="web">
